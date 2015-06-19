@@ -33,4 +33,20 @@
 * Website
 * Embed Video Profile (must from youtube link)
 
+#####  2.d) Post Local Job
+**Fields**
+* Job Category (select type, required)
+* Province (select type, required)
+* Exact location ( subtitle = indicate the barangay or a popular landmark)
+* Job Title ( subtitle = e.g Supervisor, Sales Executive, Nurse, | required)
+* Job Level (required)
+* Company Name (required)
+* Embed Video Profile (subtitle = Upload your video on www.YouTube.com and embed it here
+* Editing this will also change the video profile for all your postings)
+* Details (subtitle = Type your company information and job description here. | _ bootstrap-wysihtml5_ )
+* Application Details (subtitle = Apply By )
+* Email Address (required)
+* Embed (google map)
+
+
 
